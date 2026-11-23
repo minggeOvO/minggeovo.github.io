@@ -1,5 +1,5 @@
 ---
-title:          "Sprite: Bridging the Gap in SpMM Kernel at Low-Level Sparsity for Efficient LLM Inference"
+title:          "Bridging the Gap in SpMM Kernel at Low-Level Sparsity for Efficient LLM Inference"
 date:           2026-11-01
 selected:       true
 pub:            "IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2027"
