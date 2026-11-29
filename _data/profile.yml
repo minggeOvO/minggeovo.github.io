@@ -23,7 +23,7 @@ orcid: 0009-0001-0682-3134
 short_bio_text_justify: false
 short_bio: 
   I am a Master's student in Computer Science at the University of Science and Technology of China (USTC), under the supervision of Prof. Guangzhong Sun and Prof. Jingwei Sun. Previously, I entered the School of the Gifted Young at USTC at the age of 15, and received my B.Eng. degree in 2024 through the AI Talent Program (an honors program in the Department of Electronic Engineering and Information Science). <br>
-  My research interests lie broadly in efficient AI systems, spanning multiple layers of the technical stack, from compression algorithms (e.g., sparsification and quantization) to high-performance GPU kernels and system-level optimization. I am a GPU programming enthusiast and enjoy exploring tricky features and techniques on parallel architectures. I am also fascinated by unusual and interesting applications of GPUs on niche computational workloads.
+  My research interests lie broadly in efficient AI systems, spanning multiple layers of the technical stack, from compression algorithms (e.g., sparsification and quantization) to high-performance GPU kernels and system-level optimization. I am a GPU programming enthusiast and enjoy exploring tricky features and techniques on parallel architectures. I am also fascinated by applying GPUs to unusual computational workloads.
 
 portrait_url: /assets/images/photos/lmg.jpg
 portrait_caption: >-
