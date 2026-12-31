@@ -1,5 +1,5 @@
 ---
-title:          "Bridging the Gap in SpMM Kernel at Low-Level Sparsity for Efficient LLM Inference"
+title:          "Accelerating Sparse Matrix Multiplication Kernel at Low-Level Sparsity for Efficient LLM Inference"
 date:           2026-11-01
 selected:       true
 pub:            "IEEE International Symposium on High-Performance Computer Architecture (HPCA), 2027"
@@ -9,7 +9,7 @@ pub:            "IEEE International Symposium on High-Performance Computer Archi
 # pub_date:       "2025"
 #semantic_scholar_id: 204e3073870fae3d05bcbc2f6a8e263d9b72e776  # use this to retrieve citation count
 abstract: >-
-  This paper presents Sprite, a high-performance SpMM framework specifically designed to overcome the bitmap-decoding obstacles at low-level sparsity through sparse matrix storage and computation kernel co-design.
+  This paper presents a high-performance SpMM framework specifically designed to overcome the bitmap-decoding obstacles at low-level sparsity through sparse matrix storage and computation kernel co-design.
 cover:          /assets/images/covers/sprite.png
 authors:
   - <strong>Mingge Lu</strong>, Jingwei Sun, Junqing Lin, Guangzhong Sun
